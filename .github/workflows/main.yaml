@@ -21,5 +21,8 @@ jobs:
       - name: Install Surge
         run: npm install -g surge
 
-      - name: Deploy to Surge
-        run: surge ./ ${{ secrets.SURGE_DOMAIN }} --token ${{ secrets.SURGE_TOKEN }}
+      - - name: Deploy to Surge
+  run: surge ./ parcial-stewart-2026.surge.sh
+  env:
+    SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+
